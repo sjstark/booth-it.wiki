@@ -1,6 +1,6 @@
 **NAME REDACTED**, an online app for creating and hosting online conventions.
 
-## [Feature List](./MVP-Feature-List)
+## [Feature List](./Feature-List)
 List of features needed for the minimum viable product (MVP).
 
 ## [User Stories and Acceptance Criteria](./User-Stories)
