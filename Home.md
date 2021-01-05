@@ -15,5 +15,8 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Frontend Routes](./Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
+## [Components](./Components)
+List of components built for the React App
+
 ## [External Technologies](./External-Technologies)
 Technologies used in the application.
