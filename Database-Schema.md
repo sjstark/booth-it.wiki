@@ -1,1 +1,1 @@
-Schema of the PostgreSQL database
+https://dbdiagram.io/d/5ff410c780d742080a351060
