@@ -1,4 +1,10 @@
 List of existing resources and API's used in this application.
+# Backend
+
+## [AWS S3 Buckets](https://aws.amazon.com/s3/?c=s&sec=srv)
+Used for image and file hosting.
+
+# Frontend
 
 ## [socket.io](https://socket.io/)
 Web socket service used for real time messaging
@@ -10,8 +16,9 @@ Real time communication for the web. Used for stretch goal of implementing a liv
 Used for streamlining modal creation.
 Potential for use in "grab-box" profile customization.
 
-## [AWS S3 Buckets](https://aws.amazon.com/s3/?c=s&sec=srv)
-Used for image and file hosting.
+## [React Spring](https://www.react-spring.io/)
+Framework for adding dynamic animations to react components
+
 
 # React Components
 
