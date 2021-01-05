@@ -1,1 +1,1 @@
-here's some wireframes
+<img src="./documentation/images/SplashPageWireframe1.png" />
