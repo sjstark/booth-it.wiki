@@ -29,7 +29,7 @@ Minimum Viable Product Feature List
 * Spaces can have (3) Three varieties (NAMING TBD) which determine the amount of data allocated to the space as well as the presentation location on the website:
   * **Large** - Flagship spaces, your main hitters of the show. They have prime real estate and can be revealed as featured booths
   * **Medium** - Standard spaces, the guts of the show and the main content. These are the companies that have a good amount to show, but not the "budget" to back it
-  * **Small** - Cabana spaces, ma and pa spaces, for the small startups to get their ideas out there. Looking for opportunities to make connections to further their business.
+  * STRETCH **Small** - Cabana spaces, ma and pa spaces, for the small startups to get their ideas out there. Looking for opportunities to make connections to further their business.
 * _Attendees_ can visit a booth.
   * If a booth is accepting, they can leave their "Cards" which will be accesible by booth partners.
 * Booths can have videos, informational material, live streams, etc. on them.
@@ -54,3 +54,16 @@ Minimum Viable Product Feature List
 * Technologies used
 * Link to live site
 * Link to Wiki docs
+
+
+STETCH GOALS
+DMs
+
+
+Base goals
+3 types of users
+chatrooms for each "area"
+dashboard for events
+event page with booths/areas
+profile page for each user
+
