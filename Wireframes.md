@@ -1,1 +1,1 @@
-<img src="./documentation/images/SplashPageWireframe1.png" />
+vscode-remote://wsl%2Bubuntu/home/sjstark/aapro/capstone/app/documentation/images/SplashPageWireframe1.png
