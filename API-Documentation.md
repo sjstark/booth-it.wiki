@@ -313,35 +313,41 @@ Returns a [JSON object with properties for shields.io formatting](#Booths-Create
 ---
 # Objects
 
-## Booth Object
-```
+## User Object
+```json
 {
-  "id": 12,
-  "title": "Example booth title",
-  "estimate": 30,
-  "dueDate": "2020-11-14 13:11:04.299-05",
-  "isComplete": false,
-  "createdBy": 1,
-  "showId": 2,
+  "hashedId": "3gS1fXXFp1",
+  "firstName": "Derrick",
+  "lastName": "Davis",
+  "email": "derrick@fb.com",
+  "company": "Facebook Video Analytics",
+  "job": "External Partnership Manager",
+  "card": {BusinessCardJSONObject}
 }
 ```
 
 ## Show Object
-```
+```json
 {
-  "id": 15,
-  "title": "Personal",
-  "userId": 4,
+  "hashedId": "3gS1fXXFp1",
+  "title": "International Broadcaster's Convention",
+  "description": "IBC is the largest convention in the world for the film and media industry.",
+  "dates": ["12-21-2020", "12-22-2020", "12-24-2020"],
+  "primaryColor": "#23A3B3",
+  "secondaryColor": "#A333F3"
 }
 ```
 
-## Booths Created Object
-
-```
+## Booth Object
+```json
 {
-  "schemaVersion":1,
-  "label":"Booths Created",
-  "message":55,
-  "labelColor":"#8125B9",
-  "color":"#CDBFEA"}
+  "hashedId": "xIgNxplT6b",
+  "hashedShowId": "3gS1fXXFp1",
+  "company": "Facebook",
+  "description": "Facebook's video and marketting services can help serve metrics and analytics for your next project!",
+  "primaryColor": "#4267B2",
+  "secondaryColor": "#898F9C",
+  "size": "Large",
+  "profile": {ProfilePageJSONObject}
+}
 ```
