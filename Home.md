@@ -16,4 +16,4 @@ API routes that return JSON and that will be used by the frontend routes for acc
 Routes that return an HTML page that the user can interact with
 
 ## [External Technologies](./External-Technologies)
-Routes that return an HTML page that the user can interact with
+Technologies used in the application.
