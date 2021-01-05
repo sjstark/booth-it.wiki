@@ -1,1 +1,1 @@
-vscode-remote://wsl%2Bubuntu/home/sjstark/aapro/capstone/app/documentation/images/SplashPageWireframe1.png
+![](https://github.com/sjstark/booth-it/blob/main/documentation/images/SplashPageWireframe1.png)
