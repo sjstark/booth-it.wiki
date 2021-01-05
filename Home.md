@@ -12,6 +12,9 @@ Schema of the PostgreSQL database
 ## [API Documentation](./API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
+## [AWS S3 Bucket Directories](./AWS-Hosting)
+Documentation of directory locations for image and file hosting on AWS S3 Buckets
+
 ## [Frontend Routes](./Frontend-Routes)
 Routes that return an HTML page that the user can interact with
 
