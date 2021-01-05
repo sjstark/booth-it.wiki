@@ -1,8 +1,8 @@
 ## NavBar
 
-## Login
+## Login Modal
 
-## SignUp
+## SignUp Modal
 
 ## Auth Pop Up
 

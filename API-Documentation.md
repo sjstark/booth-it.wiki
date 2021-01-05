@@ -78,7 +78,11 @@ Endpoints for the `Shows` resource:
 * [Fully Update Show - `PUT /shows/<hashedId>`](#Fully-Update-Show)
 * [Update Part of Show - `PATCH /shows/<hashedId>`](#Update-Part-of-Show)
 * [Delete a Show - `DELETE /shows/<hashedId>`](#Delete-Show)
+* [Add a Partner - `POST /shows/<hashedId>/partners`](#Add-a-Partner)
+* [Remove a Partner - `DELETE /shows/<hashedId>/partners/<partnerId>`](#Remove-a-Partner)
+* [Search - `GET /shows/search?includes={}&excludes={}`](#Search-Shows)
 
+<!--
 ## Get All Shows
 Receive all shows that are public
 
@@ -94,7 +98,10 @@ Receive all shows that current logged in user is owner of
 
 ### Body Parameters
 
-_No Required Parameters_
+|Parameter|Type|Description|Notes|
+|---------|----|-----------|-----|
+|`userId`| `integer` | `userId` of the user creating show | required, value taken from user's session |
+
 
 ### Returns
 Upon success, returns a JSON object with key `allShows`. `allShows` contains an array of [Show Objects](#Show-Object)
@@ -167,7 +174,7 @@ _No Required Parameters_
 
 
 ### Returns
-Deletes the provided show as well as _ALL_ booths associated to show. Sends error if fails.
+Deletes the provided show as well as _ALL_ booths associated to show. Sends error if fails. -->
 
 ---
 
@@ -175,7 +182,7 @@ Deletes the provided show as well as _ALL_ booths associated to show. Sends erro
 
 Endpoints for the `Booths` resource:
 
-* [Get All - `GET /booths`](#Get-All-Booths)
+* [Get All - `GET /show/<hashedId>/booths`](#Get-All-Booths)
 * [Create New - `POST /booths`](#Create-New-Booth)
 * [Get Booth by ID - `GET /booths/<hashedId>`](#Get-Booth-by-ID)
 * [Fully Update Booth - `PUT /booths/<hashedId>`](#Fully-Update-Booth)
@@ -183,7 +190,7 @@ Endpoints for the `Booths` resource:
 * [Delete a Booth - `DELETE /booths/<hashedId>`](#Delete-Booth)
 * [Search - `GET /booths/search?includes={}&excludes={}`](#Search)
 
-## Get All Booths
+<!-- ## Get All Booths
 Gets a show of all booths the logged in user has access to
 `GET /booths`
 
@@ -300,7 +307,7 @@ _No Required Parameters_
 
 
 ### Returns
-Returns a [JSON object with properties for shields.io formatting](#Booths-Created-Object)
+Returns a [JSON object with properties for shields.io formatting](#Booths-Created-Object) -->
 
 
 ---
