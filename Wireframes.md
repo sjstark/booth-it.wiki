@@ -1,6 +1,7 @@
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/SplashPageWireframe1.png)
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/SplashPageWireframe2.png)
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/LoadingAnimationWireframe.png)
+![](https://github.com/sjstark/booth-it/blob/main/documentation/images/ShowInviteWireframe.png)
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/ShowPageWireframe.png)
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/BoothListWireframe1.png)
 ![](https://github.com/sjstark/booth-it/blob/main/documentation/images/BoothListWireframe2.png)
