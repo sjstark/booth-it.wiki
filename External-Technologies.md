@@ -10,8 +10,14 @@ Real time communication for the web. Used for stretch goal of implementing a liv
 Used for streamlining modal creation.
 Potential for use in "grab-box" profile customization.
 
+## [AWS S3 Buckets](https://aws.amazon.com/s3/?c=s&sec=srv)
+Used for image and file hosting.
+
+# React Components
+
 ## [React Image Crop](https://github.com/DominicTobias/react-image-crop)
 A react component for cropping images on the frontend of the application. Images can then be converted from blobs back to images to be uploaded to the server and passed along to AWS S3 Buckets
 
-## [AWS S3 Buckets](https://aws.amazon.com/s3/?c=s&sec=srv)
-Used for image and file hosting.
+## [React Emoji Picker](https://www.npmjs.com/package/emoji-picker-react)
+
+## [React Emoji Input](https://www.npmjs.com/package/react-input-emoji)
