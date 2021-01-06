@@ -19,6 +19,7 @@ Potential for use in "grab-box" profile customization.
 ## *[React Spring](https://www.react-spring.io/)
 Framework for adding dynamic animations to react components
 
+[React Spring v9 (beta)](https://aleclarson.github.io/react-spring/v9/)
 
 # React Components
 
