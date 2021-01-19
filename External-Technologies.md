@@ -25,7 +25,3 @@ Framework for adding dynamic animations to react components
 
 ## [React Image Crop](https://github.com/DominicTobias/react-image-crop)
 A react component for cropping images on the frontend of the application. Images can then be converted from blobs back to images to be uploaded to the server and passed along to AWS S3 Buckets
-
-## *[React Emoji Picker](https://www.npmjs.com/package/emoji-picker-react)
-
-## *[React Emoji Input](https://www.npmjs.com/package/react-input-emoji)
