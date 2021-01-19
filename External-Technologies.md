@@ -15,8 +15,10 @@ Used for web sockets for messenger app
 Web socket service used for real time messaging
 
 ## [Material UI](https://material-ui.com/)
-Used for streamlining modal creation.
-Potential for use in "grab-box" profile customization.
+Used for dialog/modal pop-ups.
+
+## [Material Pickers](https://material-ui-pickers.dev/demo/datepicker)
+Used for date-picker in show creation.
 
 ## [React Spring](https://www.react-spring.io/)
 Framework for adding dynamic animations to react components
